@@ -1,0 +1,43 @@
+package com.example.ui.theme
+
+import androidx.compose.ui.graphics.Color
+
+// Light palette — faithful to DailyTask deep teal on crisp cool slate
+val LightBackground = Color(0xFFF1F5F9)
+val LightSurface = Color(0xFFFFFFFF)
+val LightSurfaceVariant = Color(0xFFF8FAFC)
+val LightBorder = Color(0xFFCBD5E1)
+val LightOutlineVariant = Color(0xFFE2E8F0)
+val LightText = Color(0xFF0F172A)
+val LightMuted = Color(0xFF475569)
+val LightAccent = Color(0xFF0F766E)
+val LightAccentHover = Color(0xFF115E59)
+val LightAccentSoft = Color(0xFFE6F7F5)
+val LightAccentText = Color(0xFF0F5C56)
+val LightDanger = Color(0xFFB91C1C)
+val LightDangerSoft = Color(0xFFFEE2E2)
+val LightSuccess = Color(0xFF047857)
+val LightSuccessSoft = Color(0xFFD1FAE5)
+val LightWarning = Color(0xFFB45309)
+val LightWarningSoft = Color(0xFFFEF3C7)
+val LightBarBg = Color(0xFFCBD5E1)
+
+// Dark palette — midnight slate with luminous teal accents
+val DarkBackground = Color(0xFF020617)
+val DarkSurface = Color(0xFF0F172A)
+val DarkSurfaceVariant = Color(0xFF162033)
+val DarkBorder = Color(0xFF334155)
+val DarkOutlineVariant = Color(0xFF1E293B)
+val DarkText = Color(0xFFF8FAFC)
+val DarkMuted = Color(0xFF94A3B8)
+val DarkAccent = Color(0xFF0D9488)
+val DarkAccentHover = Color(0xFF14B8A6)
+val DarkAccentSoft = Color(0xFF134E4A)
+val DarkAccentText = Color(0xFF5EEAD4)
+val DarkDanger = Color(0xFFF87171)
+val DarkDangerSoft = Color(0xFF450A0A)
+val DarkSuccess = Color(0xFF34D399)
+val DarkSuccessSoft = Color(0xFF064E3B)
+val DarkWarning = Color(0xFFFBBF24)
+val DarkWarningSoft = Color(0xFF451A03)
+val DarkBarBg = Color(0xFF334155)

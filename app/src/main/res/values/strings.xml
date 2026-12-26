@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Daily Task Reminder</string>
+    <string name="notification_channel_name">Task Reminders</string>
+    <string name="notification_channel_desc">Scheduled daily task reminders and voice alerts</string>
+</resources>

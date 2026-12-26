@@ -1,0 +1,6 @@
+{
+  "name": "Daily Task Reminder",
+  "description": "100% offline bilingual English & Amharic repeated daily task reminder app with synthesized alarm chimes, voice alerts, streaks, calendar, notepad, and local backup & restore.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
